@@ -8,3 +8,19 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+
+ .h1 {
+  background-color: #FFD786 ; 
+ }
+
+ body {
+   background-image: url("background.jpg");
+   /* Rails cherchera dans app/assets/images */
+   background-size: cover;
+   background-attachment: fixed;
+   background-position: center;
+ }
+
+ form {
+  color: #FFA47F; 
+ }
